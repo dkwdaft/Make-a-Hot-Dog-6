@@ -6,6 +6,7 @@ public class MeatSpawner : MonoBehaviour
 {
     public Transform player;
     public Material[] material;
+    public Material meatMat;
     public Renderer rend;
     public GameObject meat, playerCamera;
     public Vector3 spawnPosition;
@@ -22,6 +23,7 @@ public class MeatSpawner : MonoBehaviour
             GameObject importedMeat = Instantiate(meat);
             importedMeat.transform.position = spawnPosition;
             importedMeat.GetComponent<ItemScript>().playerCamera = playerCamera;
+            importedMeat.GetComponent<Renderer>().sharedMaterial = meatMat;
         }
     }
 

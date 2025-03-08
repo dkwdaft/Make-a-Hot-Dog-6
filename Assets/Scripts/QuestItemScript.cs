@@ -9,7 +9,7 @@ public class QuestItemScript : MonoBehaviour
 
     private void OnMouseDown()
     {
-        if (questGiver.GetComponent<NPCScript>().questStart)
+        if (questGiver.GetComponent<NPCScript>().questStart && Vector3.Distance(gameObject.transform.position, player.transform.position) <= 10)
         {
             CompleteQuest();
         }

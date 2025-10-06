@@ -12,7 +12,7 @@ public class ItemScript : MonoBehaviour
         {
             gameObject.transform.position = new Vector3(gameObject.transform.position.x, 2, gameObject.transform.position.z);
 
-            gameObject.GetComponent<Rigidbody>().velocity = new Vector3(0, 0, 0);
+            gameObject.GetComponent<Rigidbody>().linearVelocity = new Vector3(0, 0, 0);
         }
     }
 
